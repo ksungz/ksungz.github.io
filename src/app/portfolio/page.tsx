@@ -156,12 +156,10 @@ export default function PortfolioPage() {
           <div className="pf-project-header">
             <h3>팀에서 함께 쓰는 규칙과 작성 흐름</h3>
             <Link className="pf-project-link" href="/case-studies/developer-workflow-ax">적용 사례 →</Link>
-            <span className="pf-badge pf-badge-running">실무 적용</span>
           </div>
           <p className="pf-project-desc">
             Cursor 규칙과 스킬을 팀의 UI 개발 기준에 맞춰 정리했습니다.
-            PR 설명, 커밋 메시지, 작업 계획, 위키 초안, QA 체크리스트처럼 자주 작성하는 산출물에 공통 형식을 적용했고,
-            여러 저장소에서 같은 설정을 재사용할 수 있도록 관리와 동기화 흐름을 구성했습니다.
+            PR 설명, 커밋 메시지, 작업 계획, 위키 초안, QA 체크리스트처럼 자주 작성하는 산출물에 공통 형식을 적용했습니다.
           </p>
         </div>
 

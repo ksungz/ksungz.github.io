@@ -1,7 +1,7 @@
 export const profileTitle = "김성재 | 서비스 개발과 운영";
 
 export const profileDescription =
-  "커머스와 게임 서비스의 UI 개발·운영 경험과 최근 서비스 운영 도구 개발을 정리했습니다.";
+  "커머스와 게임 서비스의 UI 개발과 운영 경험, 최근 서비스 운영 도구 개발을 정리했습니다.";
 
 export const profileIntroduction = [
   "커머스와 게임 서비스에서 UI를 개발하고 운영해 온 김성재입니다. 11번가에서는 모바일웹 상품상세와 앱 WebView를 맡아 가격, 옵션, 배송 등 여러 기능이 맞물리는 화면의 변경 범위를 조율했습니다. 기기별 동작과 배포 결과를 확인하고 상품상세 스타일 관리 구조와 빌드 과정도 개선했습니다.",
@@ -28,7 +28,7 @@ export const currentProjectPortfolio = {
       title: "고객용 웹과 상담 접수",
       summary:
         "홈페이지에서 안내와 계산 결과를 확인하고 상담을 신청할 수 있게 했습니다. 신청 내역과 처리 상태를 볼 수 있도록 관리자 화면도 연결했습니다.",
-      structure: "서비스 안내·계산기 → 상담 신청 → 접수 API → 관리자 접수함",
+      structure: "서비스 안내, 계산기 → 상담 신청 → 접수 API → 관리자 접수함",
       details: [
         {
           title: "계산 결과에서 상담 신청까지",
@@ -48,7 +48,7 @@ export const currentProjectPortfolio = {
       title: "재택 상담 업무 시스템",
       summary:
         "관리자 웹과 상담원용 안드로이드 앱을 만들었습니다. 웹에서 고객을 배정하고 앱에서 통화 결과와 방문 약속을 기록할 수 있습니다.",
-      structure: "관리자 웹·상담원 Android 앱 → Python API → PostgreSQL",
+      structure: "관리자 웹, 상담원 Android 앱 → Python API → PostgreSQL",
       details: [
         {
           title: "관리자와 상담원이 볼 수 있는 범위",

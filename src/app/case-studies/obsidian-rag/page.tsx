@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Obsidian RAG — 에이전트가 내 문서를 찾아보게 하기 | Case Studies",
   description:
-    "Obsidian 문서를 Ollama 임베딩으로 인덱싱하고 MCP·HTTP·CLI로 검색하는 로컬 RAG 환경. 여러 AI 에이전트가 같은 문서를 검색하는 사례.",
+    "Obsidian 문서를 Ollama 임베딩으로 인덱싱하고 MCP, HTTP, CLI로 검색하는 로컬 RAG 환경. 여러 AI 에이전트가 같은 문서를 검색하는 사례.",
 };
 
 const sections = [
@@ -21,7 +21,7 @@ const sections = [
     title: "검색 범위와 책임 경계, 운영 기준을 정하고 검증했습니다",
     body: [
       "문서 수집 범위와 청크 분할 방식, 출처 반환 규칙과 에이전트 연결 구조를 정했습니다. AI 코딩 에이전트를 활용해 Ollama 임베딩, ChromaDB 저장, 증분 인덱싱과 FastAPI 검색 서버를 구현하고 실제 문서 인덱싱과 검색 결과로 검증했습니다.",
-      "MCP·HTTP·CLI 인터페이스를 연결하고, 검색 서버가 답변을 생성하지 않고 문서 조각과 출처만 반환하도록 책임 범위를 정했습니다.",
+      "MCP, HTTP, CLI 인터페이스를 연결하고, 검색 서버가 답변을 생성하지 않고 문서 조각과 출처만 반환하도록 책임 범위를 정했습니다.",
     ],
   },
   {
@@ -102,7 +102,7 @@ export default function ObsidianRagCaseStudy() {
           여러 AI 에이전트가 같은 문서를 검색하는 환경
         </h1>
         <p className="text-sm text-[var(--color-muted)] leading-relaxed max-w-xl">
-          Obsidian 문서를 로컬 임베딩으로 인덱싱하고 MCP·HTTP·CLI로 검색해
+          Obsidian 문서를 로컬 임베딩으로 인덱싱하고 MCP, HTTP, CLI로 검색해
           에이전트 간 맥락 단절을 해결한 사례.
         </p>
         <div className="mt-4 flex flex-wrap gap-1.5">

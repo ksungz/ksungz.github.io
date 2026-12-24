@@ -32,6 +32,13 @@ const uiCaseStudies = [
 
 const personalCaseStudies = [
   {
+    id: "service-operations-build",
+    title: "TM/영업 운영시스템을 만든 과정",
+    excerpt: "친구가 하던 일을 보고 업무 시스템을 만들게 된 계기와 직접 맡은 일, AI 에이전트에 맡긴 일을 적었습니다.",
+    href: "/engineering/service-operations-build",
+    tags: ["서비스 운영", "업무 자동화", "AI 에이전트"],
+  },
+  {
     id: "commerce-options",
     title: "상품 옵션 선택 UI",
     excerpt: "색상과 사이즈 조합에 따른 재고, 추가 금액, 품절과 오류 상태를 React 컴포넌트로 구현하고 주요 상태를 Storybook에서 확인했습니다.",

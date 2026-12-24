@@ -222,7 +222,7 @@ export default function Products() {
       </section>
 
       <section id="service-operations" className="mb-12 scroll-mt-20 border-b border-[var(--color-border)] pb-10 sm:mb-16">
-        <h2 className="mb-4 text-sm font-semibold text-[var(--color-muted)]">공동 프로젝트</h2>
+        <h2 className="mb-4 text-sm font-semibold text-[var(--color-muted)]">공동 운영 서비스</h2>
         <h3 className="text-lg font-semibold">{currentProjectPortfolio.title}</h3>
         <p className="mt-2 text-xs text-[var(--color-muted)]">{currentProject.role} | {currentProject.period}</p>
         <p className="mt-4 break-keep! text-sm leading-relaxed">{currentProjectPortfolio.detailIntro}</p>
@@ -250,6 +250,14 @@ export default function Products() {
               </div>
             </section>
           ))}
+        </div>
+        <div className="mt-6 flex flex-wrap gap-2">
+          <Link
+            href="/engineering/service-operations-build"
+            className="inline-flex min-h-[44px] items-center rounded-lg border border-[var(--color-foreground)] bg-[var(--color-foreground)] px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-[var(--color-muted)] sm:min-h-0 sm:py-1.5"
+          >
+            TM/영업 운영시스템을 만든 과정 →
+          </Link>
         </div>
       </section>
 

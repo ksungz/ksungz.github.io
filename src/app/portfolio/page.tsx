@@ -14,7 +14,7 @@ export default function PortfolioPage() {
         <nav className="pf-cli-nav" aria-label="포트폴리오 탐색">
           <a href="#work">실무 UI</a>
           <a href="#workflow">AI 개발 방식</a>
-          <a href="#current-project">공동 프로젝트</a>
+          <a href="#current-project">공동 운영 서비스</a>
           <a href="#case-study">공개 UI 사례</a>
           <a href="#ai-products">개인 서비스</a>
           <a href="/career">전체 경력</a>
@@ -35,11 +35,11 @@ export default function PortfolioPage() {
         <h1>김성재</h1>
         <p className="pf-hero-statement">
           커머스와 게임 서비스의 UI 개발과 운영 개선,
-          공동 프로젝트에서 만든 웹과 업무 시스템을 정리했습니다.
+          공동 운영 서비스에서 만든 웹과 업무 시스템을 정리했습니다.
         </p>
         <div className="pf-hero-actions">
           <a className="pf-scroll-link" href="#work"><span aria-hidden="true">$</span> 실무 UI 사례 <span aria-hidden="true">↓</span></a>
-          <a className="pf-scroll-link" href="#current-project"><span aria-hidden="true">$</span> 공동 프로젝트 <span aria-hidden="true">↓</span></a>
+          <a className="pf-scroll-link" href="#current-project"><span aria-hidden="true">$</span> 공동 운영 서비스 <span aria-hidden="true">↓</span></a>
           <Link
             className="pf-3d-link"
             href="/products"
@@ -192,7 +192,7 @@ export default function PortfolioPage() {
       <hr className="pf-divider" />
 
       <section className="pf-section" id="current-project">
-        <h2 className="pf-section-title">공동 프로젝트</h2>
+        <h2 className="pf-section-title">공동 운영 서비스</h2>
         <div className="pf-project">
           <h3>{currentProjectPortfolio.title}</h3>
           <p className="pf-project-desc">{currentProject.role} | {currentProject.period}</p>
@@ -203,7 +203,7 @@ export default function PortfolioPage() {
               <p className="pf-project-desc break-keep!">{summary}</p>
             </div>
           ))}
-          <Link href="/products#service-operations" className="pf-project-link">공동 프로젝트 상세 →</Link>
+          <Link href="/products#service-operations" className="pf-project-link">공동 운영 서비스 상세 →</Link>
         </div>
       </section>
 

@@ -35,7 +35,7 @@ const featuredProducts = [
     tagline: "상담 접수부터 후속 업무와 협업 기록 관리까지",
     description: currentProject.summary,
     href: "/products#service-operations",
-    tags: ["공동 프로젝트", "관리 시스템", "AI 도구 활용"],
+    tags: ["공동 운영 서비스", "관리 시스템", "AI 도구 활용"],
   },
 ];
 
@@ -57,7 +57,7 @@ export default function Home() {
           커머스, 게임, 플랫폼 서비스에서 UI를 개발하고 운영해 왔습니다.
           11번가에서는 모바일웹 상품상세와 앱 WebView UI를 담당했고
           하이브랩에서는 약 3년간 팀장으로 요구사항, 일정과 UI 결과물의 품질을 관리했습니다.
-          최근에는 공동 프로젝트에서 AI 개발 도구를 활용해 서비스 홈페이지와 운영 관리 시스템을 만들고 있습니다.
+          최근에는 AI 개발 도구를 활용해 서비스 홈페이지와 TM/영업 운영시스템을 만들어 직접 운영하고 있습니다.
         </p>
         <div className="mt-6 sm:mt-8 flex flex-wrap gap-2 sm:gap-3">
           <Link

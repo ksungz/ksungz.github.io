@@ -4,7 +4,7 @@ import { currentProject, currentProjectPortfolio, babyPickSummary } from "@/lib/
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "공동 프로젝트의 서비스 홈페이지와 운영 관리 시스템, 개인 서비스와 AI 도구 활용 기록",
+  description: "공동 운영 서비스의 서비스 홈페이지와 운영 관리 시스템, 개인 서비스와 AI 도구 활용 기록",
 };
 
 interface ProductLink {
